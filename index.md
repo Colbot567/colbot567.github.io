@@ -18,4 +18,4 @@ title: Landing
   </tr>
 </table>
 
-Eh. 67. I hope you enjoy?
+I hope you enjoy?
